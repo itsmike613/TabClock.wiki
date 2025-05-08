@@ -14,8 +14,7 @@ It simply gets the current time, nothing more! Just customize the appearance to 
 ## Planned Features (Roadmap)
 - Customize tab title text.
 - Add more themes.
-- Improve UI (especially the settings section).
-- Fix scrolling issues.
+- Streamline fonts.
 
 ## Special Thanks
 
